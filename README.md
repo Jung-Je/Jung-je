@@ -5,10 +5,14 @@
 
 <p align="center">
   💻 I love coding and learning new things!!
+  <br><br>
+  📫 How to reach me: <a href="mailto:jjlee030415@gmail.com">jjlee030415@gmail.com</a>
+  <br><br>
+  📝 Blog: <a href="https://manggomy415.tistory.com/" target="_blank">https://manggomy415.tistory.com/</a>
   <br>
-  <br>
-  📫 How to reach me: <a href="mailto: jjlee030415@gmail.com">jjlee030415@gmail.com</a>
+  📄 Resume: <a href="https://marmalade-comic-82b.notion.site/17cac78af2b280308bd7e674d6186047?source=copy_link" target="_blank">View My Resume</a>
 </p>
+
 
 
 
