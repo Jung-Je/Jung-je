@@ -10,7 +10,7 @@
   <br><br>
   📝 Blog: <a href="https://manggomy415.tistory.com/" target="_blank">https://manggomy415.tistory.com/</a>
   <br>
-  📄 Resume: <a href="https://marmalade-comic-82b.notion.site/17cac78af2b280308bd7e674d6186047?source=copy_link" target="_blank">View My Resume</a>
+  📄 Resume: <a href="https://nova-college-148.notion.site/24b4d5a1e51a804dbfcedce5feb9fbcc?source=copy_link" target="_blank">View My Resume</a>
 </p>
 
 
