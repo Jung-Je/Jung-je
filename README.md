@@ -139,6 +139,20 @@
 <table>
   <tr>
     <td align="center" width="220">
+      <a href="https://academy.claude.com/verify/5732f9e496da4b1cb417fa7a5ffa069b">
+        <img src="assets/certificates/claude-ai-fluency-2026.png" alt="Claude Academy AI Fluency 수료 배지" width="200" />
+      </a>
+    </td>
+    <td>
+      <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" width="20" align="center" />&nbsp;<b>AI Fluency: Framework and Foundations</b>
+      <br>
+      Course Completion Badge
+      <br>
+      <sub>Claude Academy (Anthropic) · 2026.12.06 · <a href="https://academy.claude.com/verify/5732f9e496da4b1cb417fa7a5ffa069b">Verify</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
       <a href="assets/certificates/aws-jam-2024.png">
         <img src="assets/certificates/aws-jam-2024.png" alt="AWS Jam 수료증" width="200" />
       </a>
