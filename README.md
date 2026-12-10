@@ -111,6 +111,18 @@
     <th>Stack</th>
   </tr>
   <tr>
+    <td><b>KOSIS AI 통계 서비스</b><br><sub>2026.10 ~ 2026.12<br>멋쟁이사자처럼<br>기업 연계 · 4인 팀장</sub></td>
+    <td>자연어로 인구 통계를 물으면 KOSIS 통계로 답하고 차트·보고서로 보여주는 FastAPI 질의응답 서비스. 팀장으로서 통계표 검색, 데이터 적재, 답 검증, 배포 담당</td>
+    <td>
+      • LLM은 숫자 자리에 결과 참조만 쓰고 <b>코드가 값을 채우는</b> 답 쓰기를 설계해 지어낸 숫자가 답에 섞이지 않게 함<br>
+      • KOSIS 통계표 995개, 통계 값 <b>약 5.3억 행</b>을 PostgreSQL에 적재하고, 매일 새 시점이 올라온 표만 다시 적재<br>
+      • 갱신 확인이 놓치던 새 통계표 <b>221개</b>를 찾아 목록 동기화로 해결, 통계표 <b>2,364 → 2,585개</b><br>
+      • 키워드 + BGE-M3 하이브리드 검색으로 표 <b>Recall@5 93%</b>, 판·성별·대상별 표를 한 계열로 묶어 되묻기 성공 <b>35% → 65%</b><br>
+      • PR마다 테스트 <b>4,673개</b>를 돌리고, main 병합 시 AWS EC2에 자동 배포한 뒤 실제 질문으로 응답 검사
+    </td>
+    <td>FastAPI, PostgreSQL, pgvector, SQLAlchemy, BGE-M3, HyperCLOVA X, Claude API, React, TypeScript, Docker, AWS EC2, Caddy, GitHub Actions, pytest</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Jung-Je/Expiry_Note"><b>만료노트</b></a><br><sub>2026.08 ~ 2026.10<br>개인 프로젝트</sub></td>
     <td>계약·구독·보증 만료일을 한곳에서 관리하고 알림받는 웹 서비스. 회원 인증(이메일·카카오), 만료 항목, 일정·통계, 인앱 알림, 토스페이먼츠 정기결제 API 개발</td>
     <td>
