@@ -7,6 +7,8 @@
 </p>
 
 <p>
+  📊 KOSIS AI 통계 서비스 4인 팀장으로 FastAPI 질의응답 서비스를 운영 배포까지 진행, 되묻기 성공률 <b>35% → 65%</b>
+  <br>
   ⚡ 만료노트 통계 API 쿼리 <b>19회 → 4회</b>, 처리량 <b>581 → 1,539 req/s</b> (Locust로 직접 측정)
   <br>
   🔒 멀티 워커에서 rate limit이 31회/분까지 풀리는 결함을 실측으로 찾아 Redis 공유 캐시로 해결
@@ -14,8 +16,6 @@
   🚀 Django 서비스를 Docker Compose로 AWS EC2에 배포하고 GitHub Actions로 자동 배포 구성
   <br>
   🏢 대모산개발단 인턴으로 외주 요구사항 정리 → ERD 설계 → API 개발 담당
-  <br>
-  📚 멋쟁이사자처럼 자연어처리(심화) AI NLP 과정에서 PyTorch · Hugging Face · LangChain 학습 중
 </p>
 
 <p>
@@ -23,7 +23,7 @@
   <br>
   📝 Blog: <a href="https://manggomy415.tistory.com/">https://manggomy415.tistory.com/</a>
   <br>
-  📄 Resume: <a href="https://nova-college-148.notion.site/24b4d5a1e51a804dbfcedce5feb9fbcc?source=copy_link">View My Resume</a>
+  📄 Resume: <a href="https://marmalade-comic-82b.notion.site/42fac78af2b280da80a8f9339ba50e86?source=copy_link">View My Resume</a>
 </p>
 
 <br>
@@ -114,13 +114,12 @@
     <td><b>KOSIS AI 통계 서비스</b><br><sub>2026.10 ~ 2026.12<br>멋쟁이사자처럼<br>기업 연계 · 4인 팀장</sub></td>
     <td>자연어로 인구 통계를 물으면 KOSIS 통계로 답하고 차트·보고서로 보여주는 FastAPI 질의응답 서비스. 팀장으로서 통계표 검색, 데이터 적재, 답 검증, 배포 담당</td>
     <td>
-      • LLM은 숫자 자리에 결과 참조만 쓰고 <b>코드가 값을 채우는</b> 답 쓰기를 설계해 지어낸 숫자가 답에 섞이지 않게 함<br>
-      • KOSIS 통계표 995개, 통계 값 <b>약 5.3억 행</b>을 PostgreSQL에 적재하고, 매일 새 시점이 올라온 표만 다시 적재<br>
-      • 갱신 확인이 놓치던 새 통계표 <b>221개</b>를 찾아 목록 동기화로 해결, 통계표 <b>2,364 → 2,585개</b><br>
-      • 키워드 + BGE-M3 하이브리드 검색으로 표 <b>Recall@5 93%</b>, 판·성별·대상별 표를 한 계열로 묶어 되묻기 성공 <b>35% → 65%</b><br>
-      • PR마다 테스트 <b>4,673개</b>를 돌리고, main 병합 시 AWS EC2에 자동 배포한 뒤 실제 질문으로 응답 검사
+      • 숫자는 코드가 채우는 답 쓰기로 <b>LLM 숫자 환각 차단</b><br>
+      • 통계 값 <b>약 5.3억 행</b> 적재, 놓치던 새 통계표 <b>221개</b> 동기화<br>
+      • 하이브리드 검색 <b>Recall@5 93%</b>, 되묻기 성공 <b>35% → 65%</b><br>
+      • PR마다 테스트 <b>4,673개</b> 실행 후 AWS EC2 자동 배포
     </td>
-    <td>FastAPI, PostgreSQL, pgvector, SQLAlchemy, BGE-M3, HyperCLOVA X, Claude API, React, TypeScript, Docker, AWS EC2, Caddy, GitHub Actions, pytest</td>
+    <td>FastAPI, PostgreSQL, pgvector, BGE-M3, HyperCLOVA X, Docker, AWS EC2</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Jung-Je/Expiry_Note"><b>만료노트</b></a><br><sub>2026.08 ~ 2026.10<br>개인 프로젝트</sub></td>
