@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  📊 KOSIS AI 통계 서비스 4인 팀장으로 FastAPI 질의응답 서비스를 운영 배포까지 진행, 되묻기 성공률 <b>35% → 65%</b>
+  📊 KOSIS AI 통계 서비스 4인 팀장으로 FastAPI 질의응답 서비스를 운영 배포까지 진행해 <b>우수상 수상</b>, 되묻기 성공률 <b>35% → 65%</b>
   <br>
   ⚡ 만료노트 통계 API 쿼리 <b>19회 → 4회</b>, 처리량 <b>581 → 1,539 req/s</b> (Locust로 직접 측정)
   <br>
@@ -111,7 +111,7 @@
     <th>Stack</th>
   </tr>
   <tr>
-    <td><b>KOSIS AI 통계 서비스</b><br><sub>2026.10 ~ 2026.12<br>멋쟁이사자처럼<br>기업 연계 · 4인 팀장</sub></td>
+    <td><b>KOSIS AI 통계 서비스</b><br><sub>2026.10 ~ 2026.12<br>멋쟁이사자처럼<br>기업 연계 · 4인 팀장<br>🏆 우수상</sub></td>
     <td>자연어로 인구 통계를 물으면 KOSIS 통계로 답하고 차트·보고서로 보여주는 FastAPI 질의응답 서비스. 팀장으로서 통계표 검색, 데이터 적재, 답 검증, 배포 담당</td>
     <td>
       • 숫자는 코드가 채우는 답 쓰기로 <b>LLM 숫자 환각 차단</b><br>
@@ -145,9 +145,21 @@
 </table>
 
 <br>
-<h2>📜 Certificates & Activities</h2>
+<h2>📜 Awards & Certificates</h2>
 
 <table>
+  <tr>
+    <td align="center" width="220">
+      <h1>🏆</h1>
+    </td>
+    <td>
+      <b>우수상 · KOSIS AI 통계 서비스</b>
+      <br>
+      기업 연계 프로젝트 · 4인 팀장
+      <br>
+      <sub>멋쟁이사자처럼 · 2026.12</sub>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="220">
       <a href="https://academy.claude.com/verify/5732f9e496da4b1cb417fa7a5ffa069b">
